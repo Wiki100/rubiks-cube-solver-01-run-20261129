@@ -1,0 +1,12 @@
+NOTICE
+
+This entry implements Herbert Kociemba's two-phase algorithm for the 3x3
+Rubik's Cube from scratch. The algorithm itself is Kociemba's published
+method; the code in cube.mjs, twophase.mjs, rotate.mjs and main.ts is an
+original implementation written for this entry.
+
+The competition's house baseline (make.fun's two-phase 1.0.0, derived from
+cubejs 1.3.2, MIT) was used only as a reference for validation: the
+from-scratch solver reproduces the baseline's first-solution lengths and
+node counts on the practice set, which confirmed the implementation is
+correct. No baseline source code is included in this repository.
